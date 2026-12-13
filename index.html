@@ -32,6 +32,9 @@ body,main,#view,.shade,#markers,#veil{position:absolute;inset:0;width:100%;heigh
 #view{touch-action:none;cursor:grab;outline:none}#view:active,#stick:active{cursor:grabbing}
 .shade,#markers,#veil{pointer-events:none}
 .shade{background:linear-gradient(180deg,#0c252bb8,transparent 19%,transparent 76%,#091d2370)}
+body:is([data-mode=room],[data-mode=river]) .shade{display:none}
+body:is([data-mode=room],[data-mode=river]) :is(.brand,#credit){text-shadow:0 1px 3px #091d23,0 0 7px #091d23ab}
+body:is([data-mode=room],[data-mode=river]) .mark{filter:drop-shadow(0 1px 2px #112b31)}
 #veil{background:#c6dcdf;opacity:0}
 button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 button{color:inherit;background:none;border:0;font:inherit;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;transition:color .16s,background .16s}
@@ -426,7 +429,7 @@ h2{margin:0 38px 20px 0;font-size:22px}p{font-size:14px;color:#40585a;line-heigh
   },true);
 })();
 </script>
-<script id="tourScript" src="./tour.js?v=a32b0048393844d0" integrity="sha256-oysASDk4RNDxzaX1G5W7tv1rAU4D6cH7lv/46aiJFq8=" defer></script>
+<script id="tourScript" src="./tour.js?v=d961f40bbfeef75e" integrity="sha256-2WH0C7/u915E3J7qrxqAiLw8LN2F36NbJ8OUBBLvGI8=" defer></script>
 </body>
 </html>
 

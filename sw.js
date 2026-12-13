@@ -1,5 +1,5 @@
 // The release builder supplies the SHA-256 of each file and a unique build ID.
-const files={"tour.js?v=a32b0048393844d0":"oysASDk4RNDxzaX1G5W7tv1rAU4D6cH7lv/46aiJFq8=","manifest.webmanifest":"ZoJEuD8vZwrZROdEw0981CYRWd2LwU13YOP5Qp9Xx1o=","icon-180.png":"ZP5CeTObRd9QzfhpBfuKFaQxjUc4u4bp7JTGpGr9wSg=","icon-192.png":"lns3g8/Ivf9cO+tUaPmlyFzFUcehON8u+9mcwVKWA2g=","icon-512.png":"9bw1vR9JDTL88WLB4r9V/OLYFT3KwAc0X7EE+v9npno=","index.html":"Pj4LkANAhsejSKnlEuZmeocaf7DnlcW2sA2c5Ug4Sps="}, version='713662bf18a6f19f';
+const files={"tour.js?v=d961f40bbfeef75e":"2WH0C7/u915E3J7qrxqAiLw8LN2F36NbJ8OUBBLvGI8=","manifest.webmanifest":"ZoJEuD8vZwrZROdEw0981CYRWd2LwU13YOP5Qp9Xx1o=","icon-180.png":"ZP5CeTObRd9QzfhpBfuKFaQxjUc4u4bp7JTGpGr9wSg=","icon-192.png":"lns3g8/Ivf9cO+tUaPmlyFzFUcehON8u+9mcwVKWA2g=","icon-512.png":"9bw1vR9JDTL88WLB4r9V/OLYFT3KwAc0X7EE+v9npno=","index.html":"HjDZFBS7qkOIfPMtF8HR7s3UuOSXgpXk7th7Tc2Dlhs="}, version='b9ed12cb57c57fe5';
 const prefix='binjiangfu-tour-v1-', name=prefix+version;
 const root=new URL(self.registration.scope);
 const url=path=>new URL(path,root).href;
